@@ -3,10 +3,10 @@
 A practice sales page, made for a course lesson. Live at https://starkindus3s.github.io/post-repurposer-offer-page/
 
 - Nothing is for sale. The checkout is pretend, the card boxes are drawings, and nothing is sent anywhere.
-- Parts of the product aren't built yet: picking ideas, filling the week and posting on the right day.
+- Parts of the product aren't built yet: connecting accounts, picking ideas, filling the week and posting on the right day.
 - Nina Brewster, her client, the call, and all the likes, comments and views are made up. Her photo is AI-generated.
 - The example posts were written by AI for this page. They aren't output from the tool.
-- The page is `index.html`, with its photos and videos as separate files beside it. Not tested on a real phone yet.
+- The page is `index.html`, with its photos and videos as separate files beside it. Opened on a real phone on 2026-12-29.
 
 Photos: CC0, from StockSnap. Platform names and logos belong to their owners, and none of them is connected to this page.
 
